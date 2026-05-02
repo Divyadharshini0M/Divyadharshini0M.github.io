@@ -21,24 +21,13 @@ A Computer Science student passionate about technology, problem-solving, and dev
 ---
 
 ## 📂 Projects
-### 🔹 
+    Crypto Portfolio Tracker with Risk & Scam Analysis (Java + MySQL)
+    Insurance Cost Predictor (ML)
 ---
 
 ## 🎯 Activities
 - Active member of English Club  
 - Participated in debates, presentations, and group discussions  
-
----
-
-## 🏀 Achievements
-- Basketball Participation (School Level)  
-
----
-
-## 📫 Contact
-- Email: yourmail@gmail.com  
-
----
 
 ## 🌍 Portfolio Website
 👉 https://divyadharshini0m.github.io/
